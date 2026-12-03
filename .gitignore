@@ -1,0 +1,15 @@
+# Ignore generated reports by default
+reports/*
+
+# Allow only the sanitized portfolio sample
+!reports/Sample-Support-Report-SANITIZED.txt
+
+# PowerShell logs
+*.log
+
+# IDE settings
+.vscode/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
